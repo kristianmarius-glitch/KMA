@@ -1,3 +1,24 @@
 [submodule "OmniRoute"]
 	path = OmniRoute
 	url = https://github.com/diegosouzapw/OmniRoute.git
+[submodule "deepseek-harness"]
+	path = deepseek-harness
+	url = https://github.com/deepseek-ai/deepseek-harness.git
+[submodule "awesome-mcp-servers"]
+	path = awesome-mcp-servers
+	url = https://github.com/punkpeye/awesome-mcp-servers.git
+[submodule "obsidian-skills"]
+	path = obsidian-skills
+	url = https://github.com/kepano/obsidian-skills.git
+[submodule "superpowers"]
+	path = superpowers
+	url = https://github.com/obra/superpowers.git
+[submodule "coze-loop"]
+	path = coze-loop
+	url = https://github.com/coze-dev/coze-loop.git
+[submodule "open-design"]
+	path = open-design
+	url = https://github.com/nexu-io/open-design.git
+[submodule "Context-Engineering"]
+	path = Context-Engineering
+	url = https://github.com/jasontang-ai/Context-Engineering.git
