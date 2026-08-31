@@ -22,3 +22,6 @@
 [submodule "Context-Engineering"]
 	path = Context-Engineering
 	url = https://github.com/jasontang-ai/Context-Engineering.git
+[submodule "vercel"]
+	path = vercel
+	url = https://github.com/vercel/vercel.git
